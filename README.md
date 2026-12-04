@@ -168,6 +168,6 @@ Restock list              : Amoxil, Brufen
 **Overall: 19 / 19 test cases passed.**
 
 ## 7. Author Details
-* **Name:** <Your Full Name>
-* **Git UserName:** <your-github-username>
-* **Email:** <your-email@example.com>
+* **Name:** Meerab Ijaz
+* **Git UserName:** meerabaejaz
+* **Email:** meerabijaz.dev@gmail.com
